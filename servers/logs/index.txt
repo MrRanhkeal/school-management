@@ -1,0 +1,66 @@
+TypeError: route is not a function + 2025-12-24 23:28:20 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:29:55 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:02 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:05 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:07 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:14 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:16 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:17 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:19 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:27 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:31 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:32 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:33 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:35 
+Error: Cannot find module '../controller/role.controller'
+Require stack:
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:30:36 
+TypeError: argument handler must be a function + 2025-12-24 23:30:47 
+Error: Cannot find module '../util/helper'
+Require stack:
+- G:\frontend\servers\src\controllers\role.controller.js
+- G:\frontend\servers\src\routes\role.route.js
+- G:\frontend\servers\index.js + 2025-12-24 23:31:13 
+SyntaxError: Unexpected token ')' + 2025-12-24 23:36:27 
+SyntaxError: Unexpected token ',' + 2025-12-24 23:40:12 
+ReferenceError: va is not defined + 2025-12-24 23:40:15 
